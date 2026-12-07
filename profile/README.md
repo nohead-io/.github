@@ -6,7 +6,7 @@ Model your data once and get a REST API, typed SDKs, search, images, history and
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nohead-io/.github/main/profile/editor-dark.png">
-  <img src="https://raw.githubusercontent.com/nohead-io/.github/main/profile/editor-light.png" alt="Nohead's editor showing a post's history: each revision, who made it and their change note">
+  <img src="https://raw.githubusercontent.com/nohead-io/.github/main/profile/editor-light.png" alt="Nohead's editor showing a published post: its title, slug, summary and rich-text body">
 </picture>
 
 ## SDKs and tools
