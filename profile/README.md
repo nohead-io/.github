@@ -1,6 +1,6 @@
 # Nohead
 
-The data layer for your apps, agents and website. Model your data once, then use it however you like: in an editor, through the API and SDKs, from CI or through your agents. Search and history built in.
+Model your data once, then use it however you like: in an editor, through the API and SDKs, from CI or through your agents. Search and history built in.
 
 [Website](https://nohead.io) · [Docs](https://docs.nohead.io) · [Quickstart](https://docs.nohead.io/quickstart) · [Blog](https://nohead.io/blog) · [X](https://x.com/nohead_io)
 
