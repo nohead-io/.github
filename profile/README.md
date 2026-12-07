@@ -4,6 +4,8 @@ Model your data once and get a REST API, typed SDKs, search, images, history and
 
 [Website](https://nohead.io) · [Docs](https://docs.nohead.io) · [Quickstart](https://docs.nohead.io/quickstart) · [Blog](https://nohead.io/blog) · [X](https://x.com/nohead_io)
 
+**[Start free](https://app.nohead.io/sign-in)**: the Free plan needs no credit card.
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nohead-io/.github/main/profile/record-dark.png">
   <img src="https://raw.githubusercontent.com/nohead-io/.github/main/profile/record-light.png" alt="Nohead's editor showing a published post: its title, slug, summary and rich-text body">
@@ -30,4 +32,4 @@ Working sites built on Nohead. See each one live, read its code, and deploy a co
 - [Job board](https://github.com/nohead-io/starter-jobs-nextjs), in Next.js: [live](https://starter-jobs.nohead.io)
 - [Real estate](https://github.com/nohead-io/starter-real-estate-nuxt), in Nuxt: [live](https://starter-real-estate.nohead.io)
 
-Questions or feedback: [hello@nohead.io](mailto:hello@nohead.io).
+The SDKs, the CLI, the adapters and the starters are MIT-licensed. Nohead itself is a hosted service.
