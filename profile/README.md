@@ -4,6 +4,11 @@ Model your data once and get a REST API, typed SDKs, search, images, history and
 
 [Website](https://nohead.io) · [Docs](https://docs.nohead.io) · [Quickstart](https://docs.nohead.io/quickstart) · [Blog](https://nohead.io/blog) · [X](https://x.com/nohead_io)
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nohead-io/.github/main/profile/editor-dark.png">
+  <img src="https://raw.githubusercontent.com/nohead-io/.github/main/profile/editor-light.png" alt="Nohead's editor showing a post's history: each revision, who made it and their change note">
+</picture>
+
 ## SDKs and tools
 
 | | Install |
