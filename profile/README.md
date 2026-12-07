@@ -1,6 +1,6 @@
 # Nohead
 
-Model your data once, then use it however you like: in an editor, through the API and SDKs, from CI or through your agents. Search and history built in.
+Model your data once and get a REST API, typed SDKs, search, images, history and an editor for your team. Build your app on it, or use it as a headless CMS.
 
 [Website](https://nohead.io) · [Docs](https://docs.nohead.io) · [Quickstart](https://docs.nohead.io/quickstart) · [Blog](https://nohead.io/blog) · [X](https://x.com/nohead_io)
 
